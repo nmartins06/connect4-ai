@@ -1,0 +1,14 @@
+# Vídeos e ficheiros de avaliação
+*.mp4
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
